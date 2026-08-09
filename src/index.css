@@ -1,0 +1,347 @@
+/* =========================================
+   CONFIGURACIÓN GENERAL
+========================================= */
+
+body {
+    margin: 0;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f5f7fb;
+    color: #212529;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+
+/* =========================================
+   CONTENEDOR PRINCIPAL
+========================================= */
+
+.main-container {
+    min-height: 100vh;
+}
+
+
+/* =========================================
+   NAVBAR
+========================================= */
+
+.app-navbar {
+    background: linear-gradient(
+        135deg,
+        #212529,
+        #343a40
+    );
+
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.12);
+}
+
+.app-navbar .navbar-brand {
+    font-size: 1.4rem;
+    font-weight: 700;
+}
+
+.app-navbar .nav-link {
+    color: rgba(255, 255, 255, 0.8);
+    transition: 0.2s;
+}
+
+.app-navbar .nav-link:hover {
+    color: white;
+}
+
+
+/* =========================================
+   ENCABEZADO
+========================================= */
+
+.page-header {
+    margin-bottom: 35px;
+}
+
+.page-header h1 {
+    font-weight: 700;
+    color: #212529;
+}
+
+.page-header p {
+    color: #6c757d;
+}
+
+
+/* =========================================
+   TARJETA DEL FORMULARIO
+========================================= */
+
+.form-card {
+    background: white;
+    border: none;
+    border-radius: 16px;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.07);
+    margin-bottom: 40px;
+}
+
+.form-card .card-body {
+    padding: 30px;
+}
+
+.form-title {
+    font-weight: 700;
+    margin-bottom: 25px;
+}
+
+
+/* =========================================
+   INPUTS
+========================================= */
+
+.form-control,
+.form-select {
+    border: 1px solid #dee2e6;
+    border-radius: 10px;
+    padding: 11px 14px;
+    transition: 0.2s;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: #0d6efd;
+    box-shadow: 0 0 0 0.2rem rgba(
+        13,
+        110,
+        253,
+        0.12
+    );
+}
+
+
+/* =========================================
+   BOTONES
+========================================= */
+
+.btn {
+    border-radius: 9px;
+    font-weight: 600;
+    padding: 10px 18px;
+}
+
+.btn-primary {
+    box-shadow: 0 4px 10px rgba(
+        13,
+        110,
+        253,
+        0.2
+    );
+}
+
+.btn-danger {
+    box-shadow: 0 4px 10px rgba(
+        220,
+        53,
+        69,
+        0.15
+    );
+}
+
+
+/* =========================================
+   TARJETAS DE PRODUCTOS
+========================================= */
+
+.product-card {
+    background: white;
+    border: none;
+    border-radius: 16px;
+    overflow: hidden;
+
+    box-shadow: 0 5px 20px rgba(
+        0,
+        0,
+        0,
+        0.06
+    );
+
+    transition:
+        transform 0.25s ease,
+        box-shadow 0.25s ease;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+
+    box-shadow: 0 12px 30px rgba(
+        0,
+        0,
+        0,
+        0.11
+    );
+}
+
+.product-card .card-body {
+    padding: 22px;
+}
+
+.product-card .card-footer {
+    background: white;
+    border-top: 1px solid #f1f1f1;
+    padding: 15px 22px 22px;
+}
+
+
+/* =========================================
+   CATEGORÍA
+========================================= */
+
+.product-category {
+    display: inline-block;
+
+    padding: 5px 11px;
+
+    border-radius: 20px;
+
+    background-color: #e7f1ff;
+
+    color: #0d6efd;
+
+    font-size: 0.75rem;
+
+    font-weight: 700;
+
+    text-transform: uppercase;
+
+    margin-bottom: 12px;
+}
+
+
+/* =========================================
+   NOMBRE PRODUCTO
+========================================= */
+
+.product-name {
+    font-size: 1.25rem;
+
+    font-weight: 700;
+
+    margin-bottom: 10px;
+}
+
+
+/* =========================================
+   DESCRIPCIÓN
+========================================= */
+
+.product-description {
+    color: #6c757d;
+
+    line-height: 1.6;
+
+    min-height: 50px;
+}
+
+
+/* =========================================
+   PRECIO
+========================================= */
+
+.product-price {
+    color: #198754;
+
+    font-size: 1.4rem;
+
+    font-weight: 700;
+
+    margin-top: 18px;
+}
+
+
+/* =========================================
+   SECCIÓN DE PRODUCTOS
+========================================= */
+
+.products-header {
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    margin-bottom: 25px;
+}
+
+.products-header h2 {
+    font-size: 1.5rem;
+
+    font-weight: 700;
+
+    margin: 0;
+}
+
+.products-count {
+    background-color: #212529;
+
+    color: white;
+
+    padding: 7px 13px;
+
+    border-radius: 20px;
+
+    font-size: 0.8rem;
+
+    font-weight: 600;
+}
+
+
+/* =========================================
+   ALERTAS
+========================================= */
+
+.alert {
+    border: none;
+
+    border-radius: 10px;
+
+    padding: 14px 18px;
+}
+
+
+/* =========================================
+   LOADING
+========================================= */
+
+.loading-container {
+    text-align: center;
+
+    padding: 60px 20px;
+}
+
+.loading-container p {
+    margin-top: 15px;
+
+    color: #6c757d;
+}
+
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+
+@media (max-width: 768px) {
+
+    .form-card .card-body {
+        padding: 20px;
+    }
+
+    .products-header {
+        align-items: flex-start;
+
+        gap: 15px;
+
+        flex-direction: column;
+    }
+
+    .product-card {
+        margin-bottom: 20px;
+    }
+
+}

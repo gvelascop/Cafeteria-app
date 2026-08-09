@@ -1,0 +1,33 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "name": "Desayuno tradicional",
+      "description": "Huevos, arepa, queso y café.",
+      "price": 12000,
+      "category": "Desayunos"
+    },
+    {
+      "id": "2",
+      "name": "Almuerzo ejecutivo",
+      "description": "Arroz, proteína, ensalada, sopa y bebida.",
+      "price": 18000,
+      "category": "Almuerzos"
+    },
+    {
+      "id": "3",
+      "name": "Café con leche",
+      "description": "Café colombiano con leche caliente.",
+      "price": 5000,
+      "category": "Bebidas"
+    },
+    {
+      "name": "Arepa con queso",
+      "description": "Arepa de maiz con queso caliente",
+      "price": 8000,
+      "category": "Desayunos",
+      "id": "L5MgEfFf9OI"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

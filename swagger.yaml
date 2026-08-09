@@ -1,0 +1,175 @@
+openapi: 3.0.3
+
+info:
+  title: API Cafetería Institucional
+  description: >
+    API REST simulada para administrar los productos
+    del menú de una cafetería institucional.
+  version: 1.0.0
+
+servers:
+  - url: http://localhost:3000
+    description: Servidor local de JSON Server
+
+tags:
+  - name: Productos
+    description: Operaciones relacionadas con los productos del menú
+
+paths:
+
+  /products:
+
+    get:
+      tags:
+        - Productos
+
+      summary: Obtener todos los productos
+
+      description:
+        Consulta todos los productos registrados
+        en el menú de la cafetería.
+
+      responses:
+
+        "200":
+          description: Lista de productos obtenida correctamente
+
+          content:
+            application/json:
+              schema:
+                type: array
+
+                items:
+                  $ref: "#/components/schemas/Product"
+
+
+    post:
+      tags:
+        - Productos
+
+      summary: Registrar un producto
+
+      description:
+        Crea un nuevo producto dentro del menú
+        de la cafetería.
+
+      requestBody:
+
+        required: true
+
+        content:
+
+          application/json:
+
+            schema:
+              $ref: "#/components/schemas/ProductInput"
+
+      responses:
+
+        "201":
+          description: Producto registrado correctamente
+
+          content:
+            application/json:
+
+              schema:
+                $ref: "#/components/schemas/Product"
+
+        "400":
+          description: Datos inválidos
+
+
+  /products/{id}:
+
+    delete:
+
+      tags:
+        - Productos
+
+      summary: Eliminar un producto
+
+      description:
+        Elimina un producto utilizando
+        su identificador.
+
+      parameters:
+
+        - name: id
+
+          in: path
+
+          required: true
+
+          description: Identificador del producto
+
+          schema:
+            type: integer
+
+      responses:
+
+        "200":
+          description: Producto eliminado correctamente
+
+        "404":
+          description: Producto no encontrado
+
+
+components:
+
+  schemas:
+
+    Product:
+
+      type: object
+
+      properties:
+
+        id:
+          type: integer
+          example: 1
+
+        name:
+          type: string
+          example: Desayuno tradicional
+
+        description:
+          type: string
+          example: Huevos, arepa, queso y café.
+
+        price:
+          type: number
+          example: 12000
+
+        category:
+          type: string
+          example: Desayunos
+
+
+    ProductInput:
+
+      type: object
+
+      required:
+
+        - name
+        - description
+        - price
+        - category
+
+      properties:
+
+        name:
+          type: string
+          example: Arepa con queso
+
+        description:
+          type: string
+          example: Arepa de maíz con queso caliente.
+
+        price:
+          type: number
+          example: 8000
+
+        category:
+          type: string
+          example: Desayunos
